@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portofolio - TruVal</title>
+<!-- Google Fonts: Plus Jakarta Sans & Playfair Display -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- NAVIGASI -->
+<nav class="navbar navbar-expand-lg sticky-top" id="mainNavbar">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">
+      <img src="asset/logo2.png" alt="Logo TruVal">
+      <span>TruVal<span>.</span></span>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto align-items-center gap-lg-2">
+        <li class="nav-item"><a class="nav-link" id="nav-tentang" href="tentang.html">Layanan Kami</a></li>
+        <li class="nav-item"><a class="nav-link active" id="nav-portofolio" href="portofolio.html">Portofolio</a></li>
+        <li class="nav-item"><a class="nav-link" id="nav-testimoni" href="testimoni.html">Testimoni</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- MENU 3: PORTOFOLIO (GAYA ANNUAL REPORT KORPORAT BERSAMBUTAN DENGAN GAMBAR SESUAI BIDANG) -->
+<div id="page-portofolio" class="page-section">
+  <section class="py-5 bg-white"><div class="container">
+  <div class="text-center mb-5 scroll-animate">
+  <span class="badge bg-light text-dark border mb-2 px-3 py-1 font-monospace">Rekam Jejak Profesional</span>
+  <h2 class="fw-bold" style="color: var(--truval-navy);">Portofolio Laporan Korporat & Akademik</h2>
+  <p class="text-muted mx-auto" style="max-width:640px">Berikut adalah portofolio pengerjaan dan penataan laporan berstandar laporan tahunan profesional.</p>
+  </div>
+  <div class="chips scroll-animate">
+  <button class="chip active" data-cat="all">Semua</button>
+  <button class="chip" data-cat="UMKM">UMKM & Retail</button>
+  <button class="chip" data-cat="organisasi">Organisasi</button>
+  <button class="chip" data-cat="Koperasi">Koperasi & Nirlaba</button>
+  <button class="chip" data-cat="Perusahaan Jasa">Perusahaan Jasa</button>
+  <button class="chip" data-cat="Studi Akademik">Studi Akademik</button>
+  </div>
+
+  <div class="row g-4" id="bookGrid">
+  
+  <!-- Item TRV-01 -->
+  <div class="col-md-6 col-lg-4 book-item scroll-animate" data-cat="UMKM">
+    <div class="report-card">
+      <div class="report-cover-wrapper">
+        <img src="https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?auto=format&fit=crop&w=600&q=80" alt="Jurnal Keuangan UMKM" class="report-cover-bg">
+        <div class="report-cover-gradient" style="background: linear-gradient(180deg, rgba(13, 148, 136, 0.4) 0%, rgba(10, 25, 47, 0.9) 100%);"></div>
+        <div class="report-cover-content">
+          <div>
+            <span class="report-year-badge mb-2">Jurnal Keuangan</span>
+            <div class="report-title-main">Jurnal Keuangan UMKM</div>
+            <div class="report-subtitle-sub">Hasilnya Balance Siap Digunakan</div>
+          </div>
+          <div class="d-flex justify-content-between align-items-end">
+            <span class="report-id-code">#TRV-01</span>
+            <span class="badge bg-light text-dark font-monospace" style="font-size:0.65rem;">UMKM</span>
+          </div>
+        </div>
+      </div>
+      <span class="tool-badge">UMKM</span>
+      <h6>Jurnal Keuangan UMKM</h6>
+      <p>Jurnal mengalami selisih sehingga laporan laba rugi tidak balance.</p>
+      <button class="btn-detail" onclick="openPortfolioModal('#TRV-01', 'Jurnal Keuangan UMKM', 'Jurnal Keuangan bagian UMKM', 'Jurnal mengalami selisih sehingga laporan laba rugi tidak balance akhirnya Tim Truval membuka jurnal buku besar, dan merumuskan sesuai format, akhirnya balance kembali. Hasil Akhirnya: Neraca balance 0 selisih, siap presentasi & audit.', 'porto/TRV-01.xlsx')">Lihat Detail</button>
+    </div>
+  </div>
+
+  <!-- Item TRV-02 -->
+  <div class="col-md-6 col-lg-4 book-item scroll-animate" data-cat="UMKM">
+    <div class="report-card">
+      <div class="report-cover-wrapper">
+        <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=600&q=80" alt="UMKM Kuliner" class="report-cover-bg">
+        <div class="report-cover-gradient" style="background: linear-gradient(180deg, rgba(234, 88, 12, 0.45) 0%, rgba(15, 23, 42, 0.92) 100%);"></div>
+        <div class="report-cover-content">
+          <div>
+            <span class="report-year-badge mb-2">UMKM Kuliner</span>
+            <div class="report-title-main">Warung Kuliner Sejahtera</div>
+            <div class="report-subtitle-sub">Rekonsiliasi HPP & Laba Ditahan</div>
+          </div>
+          <div class="d-flex justify-content-between align-items-end">
+            <span class="report-id-code">#TRV-02</span>
+            <span class="badge bg-light text-dark font-monospace" style="font-size:0.65rem;">UMKM Kuliner</span>
+          </div>
+        </div>
+      </div>
+      <span class="tool-badge">UMKM</span>
+      <h6>Warung Kuliner Sejahtera</h6>
+      <p>Rekonsiliasi HPP & Laba Ditahan selesai.</p>
+      <button class="btn-detail" onclick="openPortfolioModal('#TRV-02', 'Warung Kuliner Sejahtera', 'UMKM Kuliner (Warung Kuliner Sejahtera) bagian UMKM', 'Rekonsiliasi HPP & Laba Ditahan selesai. Hasil Akhirnya Neraca balance 0 selisih, siap presentasi & audit.', 'porto/TRV-02.xlsx')">Lihat Detail</button>
+    </div>
+  </div>
+
+  <!-- Item TRV-03 -->
+  <div class="col-md-6 col-lg-4 book-item scroll-animate" data-cat="organisasi">
+    <div class="report-card">
+      <div class="report-cover-wrapper">
+        <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=600&q=80" alt="Organisasi Kemahasiswaan" class="report-cover-bg">
+        <div class="report-cover-gradient" style="background: linear-gradient(180deg, rgba(79, 70, 229, 0.45) 0%, rgba(10, 25, 47, 0.9) 100%);"></div>
+        <div class="report-cover-content">
+          <div>
+            <span class="report-year-badge mb-2">Organisasi</span>
+            <div class="report-title-main">HIMA Manajemen - LPJ</div>
+            <div class="report-subtitle-sub">Kas Kegiatan & Surplus/Defisit</div>
+          </div>
+          <div class="d-flex justify-content-between align-items-end">
+            <span class="report-id-code">#TRV-03</span>
+            <span class="badge bg-light text-dark font-monospace" style="font-size:0.65rem;">HIMA Manajemen</span>
+          </div>
+        </div>
+      </div>
+      <span class="tool-badge">Organisasi</span>
+      <h6>HIMA Manajemen - LPJ</h6>
+      <p>Rekonsiliasi Inflow/Outflow Kas Kegiatan & Surplus/Defisit selesai.</p>
+      <button class="btn-detail" onclick="openPortfolioModal('#TRV-03', 'HIMA Manajemen - LPJ', 'Organisasi Kemahasiswaan (HIMA Manajemen - LPJ) bagian organisasi', 'Rekonsiliasi Inflow/Outflow Kas Kegiatan & Surplus/Defisit selesai. Hasil Akhirnya Neraca balance 0 selisih, siap presentasi & audit.', 'porto/TRV-03.xlsx')">Lihat Detail</button>
+    </div>
+  </div>
+
+  <!-- Item TRV-04 -->
+  <div class="col-md-6 col-lg-4 book-item scroll-animate" data-cat="Koperasi">
+    <div class="report-card">
+      <div class="report-cover-wrapper">
+        <img src="https://i.pinimg.com/1200x/f5/50/98/f55098935fba4cd5ab6a1755ec55359d.jpg" alt="Organisasi Nirlaba" class="report-cover-bg">
+        <div class="report-cover-gradient" style="background: linear-gradient(180deg, rgba(16, 185, 129, 0.45) 0%, rgba(15, 23, 42, 0.9) 100%);"></div>
+        <div class="report-cover-content">
+          <div>
+            <span class="report-year-badge mb-2">Organisasi Nirlaba</span>
+            <div class="report-title-main">Yayasan Peduli Bersama</div>
+            <div class="report-subtitle-sub">ISAK 35 Aset Bersih Terikat & Tidak Terikat</div>
+          </div>
+          <div class="d-flex justify-content-between align-items-end">
+            <span class="report-id-code">#TRV-04</span>
+            <span class="badge bg-light text-dark font-monospace" style="font-size:0.65rem;">Koperasi & Nirlaba</span>
+          </div>
+        </div>
+      </div>
+      <span class="tool-badge">Koperasi</span>
+      <h6>Yayasan Peduli Bersama - ISAK 35</h6>
+      <p>Rekonsiliasi Aset Bersih Terikat & Tidak Terikat (ISAK 35) selesai.</p>
+      <button class="btn-detail" onclick="openPortfolioModal('#TRV-04', 'Yayasan Peduli Bersama', 'Organisasi Nirlaba (Yayasan Peduli Bersama - ISAK 35), bagian Koperasi', 'Rekonsiliasi Aset Bersih Terikat & Tidak Terikat (ISAK 35) selesai. Hasil Akhirnya Neraca balance 0 selisih, siap presentasi & audit.', 'porto/TRV-04.xlsx')">Lihat Detail</button>
+    </div>
+  </div>
+
+  <!-- Item TRV-05 -->
+  <div class="col-md-6 col-lg-4 book-item scroll-animate" data-cat="Perusahaan Jasa">
+    <div class="report-card">
+      <div class="report-cover-wrapper">
+        <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=600&q=80" alt="Perusahaan Jasa Korporasi" class="report-cover-bg">
+        <div class="report-cover-gradient" style="background: linear-gradient(180deg, rgba(2, 132, 199, 0.45) 0%, rgba(10, 25, 47, 0.92) 100%);"></div>
+        <div class="report-cover-content">
+          <div>
+            <span class="report-year-badge mb-2">Korporasi</span>
+            <div class="report-title-main">PT Konsultan Utama Sejahtera</div>
+            <div class="report-subtitle-sub">Net Income & Retained Earnings</div>
+          </div>
+          <div class="d-flex justify-content-between align-items-end">
+            <span class="report-id-code">#TRV-05</span>
+            <span class="badge bg-light text-dark font-monospace" style="font-size:0.65rem;">Perusahaan Jasa</span>
+          </div>
+        </div>
+      </div>
+      <span class="tool-badge">Perusahaan Jasa</span>
+      <h6>PT Konsultan Utama Sejahtera</h6>
+      <p>Rekonsiliasi Laba Bersih Setelah Pajak (Net Income) & Retained Earnings selesai.</p>
+      <button class="btn-detail" onclick="openPortfolioModal('#TRV-05', 'PT Konsultan Utama Sejahtera', 'Perusahaan Jasa Korporasi (PT Konsultan Utama Sejahtera), bagian Perusahaan Jasa', 'Rekonsiliasi Laba Bersih Setelah Pajak (Net Income) & Retained Earnings selesai. Hasil Akhirnya Neraca balance 0 selisih, siap presentasi & audit.', 'porto/TRV-05.xlsx')">Lihat Detail</button>
+    </div>
+  </div>
+
+  <!-- Item TRV-06 -->
+  <div class="col-md-6 col-lg-4 book-item scroll-animate" data-cat="Studi Akademik">
+    <div class="report-card">
+      <div class="report-cover-wrapper">
+        <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=600&q=80" alt="Studi Akademik Keuangan" class="report-cover-bg">
+        <div class="report-cover-gradient" style="background: linear-gradient(180deg, rgba(147, 51, 234, 0.45) 0%, rgba(15, 23, 42, 0.9) 100%);"></div>
+        <div class="report-cover-content">
+          <div>
+            <span class="report-year-badge mb-2">Studi Akademik</span>
+            <div class="report-title-main">PT Mandiri Teknologi Tama</div>
+            <div class="report-subtitle-sub">Matriks Rasio Solvabilitas & Ekuitas</div>
+          </div>
+          <div class="d-flex justify-content-between align-items-end">
+            <span class="report-id-code">#TRV-06</span>
+            <span class="badge bg-light text-dark font-monospace" style="font-size:0.65rem;">Studi Akademik</span>
+          </div>
+        </div>
+      </div>
+      <span class="tool-badge">Studi Akademik</span>
+      <h6>PT Mandiri Teknologi Tama</h6>
+      <p>Rekonsiliasi Matriks Rasio Solvabilitas & Ekuitas Saham selesai.</p>
+      <button class="btn-detail" onclick="openPortfolioModal('#TRV-06', 'PT Mandiri Teknologi Tama', 'Studi Akademik Keuangan (PT Mandiri Teknologi Tama) bagian Studi Akademik', 'Rekonsiliasi Matriks Rasio Solvabilitas & Ekuitas Saham selesai. Hasil Akhirnya Neraca balance 0 selisih, siap presentasi & audit.', 'porto/TRV-06.xlsx')">Lihat Detail</button>
+    </div>
+  </div>
+
+  <!-- Item TRV-07 -->
+  <div class="col-md-6 col-lg-4 book-item scroll-animate" data-cat="UMKM">
+    <div class="report-card">
+      <div class="report-cover-wrapper">
+        <img src="https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=600&q=80" alt="UMKM Kerajinan Bambu" class="report-cover-bg">
+        <div class="report-cover-gradient" style="background: linear-gradient(180deg, rgba(217, 119, 6, 0.45) 0%, rgba(10, 25, 47, 0.9) 100%);"></div>
+        <div class="report-cover-content">
+          <div>
+            <span class="report-year-badge mb-2">UMKM Kerajinan</span>
+            <div class="report-title-main">Kreasi Bambu Nusantara</div>
+            <div class="report-subtitle-sub">Perubahan Ekuitas & Prive Pemilik</div>
+          </div>
+          <div class="d-flex justify-content-between align-items-end">
+            <span class="report-id-code">#TRV-07</span>
+            <span class="badge bg-light text-dark font-monospace" style="font-size:0.65rem;">UMKM & Retail</span>
+          </div>
+        </div>
+      </div>
+      <span class="tool-badge">UMKM & Retail</span>
+      <h6>Kreasi Bambu Nusantara</h6>
+      <p>Rekonsiliasi Laporan Perubahan Ekuitas & Prive Pemilik selesai.</p>
+      <button class="btn-detail" onclick="openPortfolioModal('#TRV-07', 'Kreasi Bambu Nusantara', 'UMKM Kerajinan (Kreasi Bambu Nusantara) bagian UMKM & Retail', 'Rekonsiliasi Laporan Perubahan Ekuitas & Prive Pemilik selesai. Hasil Akhirnya Neraca balance 0 selisih, siap presentasi & audit.', 'porto/TRV-07.xlsx')">Lihat Detail</button>
+    </div>
+  </div>
+
+  <!-- Item TRV-08 -->
+  <div class="col-md-6 col-lg-4 book-item scroll-animate" data-cat="UMKM">
+    <div class="report-card">
+      <div class="report-cover-wrapper">
+        <img src="https://images.unsplash.com/photo-1545173168-9f1947eebb7f?auto=format&fit=crop&w=600&q=80" alt="UMKM Laundry" class="report-cover-bg">
+        <div class="report-cover-gradient" style="background: linear-gradient(180deg, rgba(6, 182, 212, 0.45) 0%, rgba(15, 23, 42, 0.9) 100%);"></div>
+        <div class="report-cover-content">
+          <div>
+            <span class="report-year-badge mb-2">UMKM Jasa</span>
+            <div class="report-title-main">Bersih Kilat Laundry</div>
+            <div class="report-subtitle-sub">Arus Kas Bersih & Penyesuaian Ekuitas</div>
+          </div>
+          <div class="d-flex justify-content-between align-items-end">
+            <span class="report-id-code">#TRV-08</span>
+            <span class="badge bg-light text-dark font-monospace" style="font-size:0.65rem;">UMKM & Retail</span>
+          </div>
+        </div>
+      </div>
+      <span class="tool-badge">UMKM & Retail</span>
+      <h6>Bersih Kilat Laundry</h6>
+      <p>Rekonsiliasi Arus Kas Bersih & Penyesuaian Ekuitas selesai.</p>
+      <button class="btn-detail" onclick="openPortfolioModal('#TRV-08', 'Bersih Kilat Laundry', 'UMKM Jasa (Bersih Kilat Laundry) bagian UMKM & Retail', 'Rekonsiliasi Arus Kas Bersih & Penyesuaian Ekuitas selesai. Hasil Akhirnya Neraca balance 0 selisih, siap presentasi & audit.', 'porto/TRV-08.xlsx')">Lihat Detail</button>
+    </div>
+  </div>
+
+  <!-- Item TRV-09 -->
+  <div class="col-md-6 col-lg-4 book-item scroll-animate" data-cat="UMKM">
+    <div class="report-card">
+      <div class="report-cover-wrapper">
+        <img src="https://images.unsplash.com/photo-1558769132-cb1aea458c5e?auto=format&fit=crop&w=600&q=80" alt="Fashion & Konveksi" class="report-cover-bg">
+        <div class="report-cover-gradient" style="background: linear-gradient(180deg, rgba(225, 29, 72, 0.45) 0%, rgba(10, 25, 47, 0.92) 100%);"></div>
+        <div class="report-cover-content">
+          <div>
+            <span class="report-year-badge mb-2">Fashion & Konveksi</span>
+            <div class="report-title-main">Konveksi Busana Indah</div>
+            <div class="report-subtitle-sub">HPP Manufaktur & Laba Ditahan</div>
+          </div>
+          <div class="d-flex justify-content-between align-items-end">
+            <span class="report-id-code">#TRV-09</span>
+            <span class="badge bg-light text-dark font-monospace" style="font-size:0.65rem;">UMKM & Retail</span>
+          </div>
+        </div>
+      </div>
+      <span class="tool-badge">UMKM & Retail</span>
+      <h6>Konveksi Busana Indah</h6>
+      <p>Rekonsiliasi Biaya Produksi (HPP Manufaktur) & Laba Ditahan selesai.</p>
+      <button class="btn-detail" onclick="openPortfolioModal('#TRV-09', 'Konveksi Busana Indah', 'UMKM Fashion & Konveksi (Konveksi Busana Indah) bagian UMKM & Retail', 'Rekonsiliasi Biaya Produksi (HPP Manufaktur) & Laba Ditahan selesai. Hasil Akhirnya Neraca balance 0 selisih, siap presentasi & audit.', 'porto/TRV-09.xlsx')">Lihat Detail</button>
+    </div>
+  </div>
+
+  <!-- Item TRV-10 -->
+  <div class="col-md-6 col-lg-4 book-item scroll-animate" data-cat="UMKM">
+    <div class="report-card">
+      <div class="report-cover-wrapper">
+        <img src="https://images.unsplash.com/photo-1604719312566-8912e9227c6a?auto=format&fit=crop&w=600&q=80" alt="UMKM Ritel Toko" class="report-cover-bg">
+        <div class="report-cover-gradient" style="background: linear-gradient(180deg, rgba(5, 150, 105, 0.45) 0%, rgba(15, 23, 42, 0.9) 100%);"></div>
+        <div class="report-cover-content">
+          <div>
+            <span class="report-year-badge mb-2">UMKM Ritel</span>
+            <div class="report-title-main">Toko Rejeki Utama</div>
+            <div class="report-subtitle-sub">Persediaan Barang Dagangan & Ekuitas Pemilik</div>
+          </div>
+          <div class="d-flex justify-content-between align-items-end">
+            <span class="report-id-code">#TRV-10</span>
+            <span class="badge bg-light text-dark font-monospace" style="font-size:0.65rem;">UMKM & Retail</span>
+          </div>
+        </div>
+      </div>
+      <span class="tool-badge">UMKM & Retail</span>
+      <h6>Toko Rejeki Utama</h6>
+      <p>Rekonsiliasi Persediaan Barang Dagangan & Ekuitas Pemilik selesai.</p>
+      <button class="btn-detail" onclick="openPortfolioModal('#TRV-10', 'Toko Rejeki Utama', 'UMKM Ritel (Toko Rejeki Utama) bagian UMKM & Retail', 'Rekonsiliasi Persediaan Barang Dagangan & Ekuitas Pemilik selesai. Hasil Akhirnya Neraca balance 0 selisih, siap presentasi & audit.', 'porto/TRV-10.xlsx')">Lihat Detail</button>
+    </div>
+  </div>
+
+  </div>
+  </div></section>
+</div>
+
+<!-- MODAL PORTOFOLIO -->
+<div class="modal fade" id="portfolioModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title fw-bold" id="modalProjId">Detail Studi Kasus</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Tutup"></button>
+      </div>
+      <div class="modal-body p-4">
+        <h6 class="fw-bold mb-2" style="color: var(--truval-tosca-dark);" id="modalProjTitle">Rekonsiliasi</h6>
+        <p class="text-muted small" id="modalProjDesc">Deskripsi ringkas proyek...</p>
+        <div class="p-3 rounded-3 mt-3" style="background-color: var(--truval-tosca-light);">
+          <strong class="small d-block mb-1" style="color: var(--truval-navy);">Hasil Akhir:</strong>
+          <span class="small fw-semibold" style="color: var(--truval-tosca-dark);"><i class="bi bi-check-circle me-1"></i> Neraca balance 0 selisih, siap presentasi & audit.</span>
+        </div>
+        <div class="mt-4 pt-3 border-top d-flex justify-content-between align-items-center">
+          <span class="small text-muted">Contoh Laporan Setelah Diperbaiki:</span>
+          <!-- Tautan Tombol Unduh File dari Folder 'porto' -->
+          <a id="btnDownloadPorto" href="#" target="_blank" class="btn btn-sm btn-outline-custom fw-semibold">
+            <i class="bi bi-file-earmark-arrow-down-fill me-1"></i> Lihat File Perbaikan
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer><div class="container">
+<div class="row g-4 mb-4">
+<div class="col-lg-4"><h5 class="fw-bold mb-3">TruVal<span style="color:var(--truval-tosca)">.</span></h5><p class="small">Layanan profesional pemeriksaan, perapihan, dan verifikasi korelasi angka laporan keuangan terstruktur.</p></div>
+<div class="col-lg-3 col-6"><h6 class="fw-bold mb-3">Navigasi</h6><ul class="list-unstyled small mb-0">
+<li class="mb-2"><a href="index.html">Beranda</a></li>
+<li class="mb-2"><a href="tentang.html">Layanan Kami</a></li>
+<li class="mb-2"><a href="portofolio.html">Portofolio</a></li>
+<li class="mb-2"><a href="testimoni.html">Testimoni</a></li></ul></div>
+<div class="col-lg-5 col-6"><h6 class="fw-bold mb-3">Hubungi Kami</h6><p class="small mb-3">Konsultasi online gratis siap membantu pemeriksaan dokumen keuangan Anda.</p>
+<div class="d-flex">
+<a href="https://www.tiktok.com/@truval.id?_r=1&_t=ZS-9AjYHNof9B1" target="_blank" class="social-icon" aria-label="TikTok"><i class="bi bi-tiktok"></i></a>
+<a href="https://www.instagram.com/truval.id?cplk=MWtoMzBtdW14bDF4Zg==" target="_blank" class="social-icon" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+<a href="https://wa.me/6285600030264?text=Halo%20TruVal,%20saya%20ingin%20konsultasi%20mengenai%20laporan%20keuangan.%0A%0ANama:%20%0AJenis%20Usaha/Akademik:%20%0AKendala%20Laporan:%20" target="_blank" class="social-icon" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+<a href="mailto:info@truvalfinance.com" class="social-icon" aria-label="Email"><i class="bi bi-envelope-fill"></i></a></div></div>
+</div>
+<div class="border-top border-secondary border-opacity-25 pt-3 text-center small"><p class="mb-0">&copy; 2026 TruVal Finance Services. All rights reserved.</p></div>
+</div></footer>
+
+<!-- FLOATING WA BUTTON -->
+<a href="https://wa.me/6285600030264?text=Halo%20TruVal,%20saya%20ingin%20konsultasi%20mengenai%20laporan%20keuangan.%0A%0ANama:%20%0AJenis%20Usaha/Akademik:%20%0AKendala%20Laporan:%20" id="floatWaBtn" class="float-wa" target="_blank" aria-label="Hubungi WhatsApp"><i class="bi bi-whatsapp"></i></a>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
