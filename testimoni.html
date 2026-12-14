@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Testimoni - TruVal</title>
+<!-- Google Fonts: Plus Jakarta Sans & Playfair Display -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- NAVIGASI -->
+<nav class="navbar navbar-expand-lg sticky-top" id="mainNavbar">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">
+      <img src="asset/logo2.png" alt="Logo TruVal">
+      <span>TruVal<span>.</span></span>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto align-items-center gap-lg-2">
+        <li class="nav-item"><a class="nav-link" id="nav-tentang" href="tentang.html">Layanan Kami</a></li>
+        <li class="nav-item"><a class="nav-link" id="nav-portofolio" href="portofolio.html">Portofolio</a></li>
+        <li class="nav-item"><a class="nav-link active" id="nav-testimoni" href="testimoni.html">Testimoni</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- MENU 4: TESTIMONI -->
+<div id="page-testimoni" class="page-section">
+  <section class="py-5 bg-white">
+    <div class="container">
+      <div class="text-center mb-5 scroll-animate">
+        <span class="badge bg-light text-dark border mb-2 px-3 py-1 font-monospace">Bukti Layanan Nyata</span>
+        <h2 class="fw-bold" style="color: var(--truval-navy);">Consultation Review</h2>
+        <p class="text-muted small mx-auto" style="max-width:580px">Tangkapan layar kepuasan, ulasan, dan hasil diskusi nyata bersama klien TruVal.</p>
+      </div>
+      
+      <!-- Testimoni Carousel (Bisa digeser ke kanan & kiri) -->
+      <div id="testimoniCarousel" class="carousel slide scroll-animate" data-bs-ride="carousel" data-bs-interval="4500">
+        <div class="carousel-inner">
+          
+          <!-- Slide 1 -->
+          <div class="carousel-item active">
+            <div class="row g-4 justify-content-center">
+              <div class="col-sm-6 col-lg-4 col-xl-3">
+                <div class="review-screenshot-card">
+                  <div class="review-img-wrapper mb-3" onclick="zoomChatImg('asset/f1.jpg', 'Rekonsiliasi Neraca Balance - UD Sumber Rejeki')">
+                    <img src="asset/f1.jpg" alt="Bukti Chat Review 1" class="review-screenshot-img">
+                    <div class="review-img-overlay"><i class="bi bi-zoom-in fs-3"></i></div>
+                  </div>
+                  <div class="mt-auto">
+                    <span class="badge bg-success bg-opacity-10 text-success mb-1">UMKM / Retail</span>
+                    <h6 class="fw-bold text-dark mb-1">UD Sumber Rejeki</h6>
+                    <p class="text-muted small mb-0">"Puji Tuhan kak, selisih 18 juta langsung ketemu setelah dibantu telusuri buku besar."</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-sm-6 col-lg-4 col-xl-3">
+                <div class="review-screenshot-card">
+                  <div class="review-img-wrapper mb-3" onclick="zoomChatImg('asset/f2.jpeg', 'Perapihan Format CaLK - PT Karya Mandiri')">
+                    <img src="asset/f2.jpeg" alt="Bukti Chat Review 2" class="review-screenshot-img">
+                    <div class="review-img-overlay"><i class="bi bi-zoom-in fs-3"></i></div>
+                  </div>
+                  <div class="mt-auto">
+                    <span class="badge bg-info bg-opacity-10 text-info mb-1">Studi Akademik</span>
+                    <h6 class="fw-bold text-dark mb-1">PT Karya Mandiri</h6>
+                    <p class="text-muted small mb-0">"Format CaLK dan rumus Excel langsung rapi, dosen pembimbing gak banyak revisi lagi."</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-sm-6 col-lg-4 col-xl-3">
+                <div class="review-screenshot-card">
+                  <div class="review-img-wrapper mb-3" onclick="zoomChatImg('asset/f3.jpeg', 'Pencatatan Arus Kas - CV Jasa Nusantara')">
+                    <img src="asset/f3.jpeg" alt="Bukti Chat Review 3" class="review-screenshot-img">
+                    <div class="review-img-overlay"><i class="bi bi-zoom-in fs-3"></i></div>
+                  </div>
+                  <div class="mt-auto">
+                    <span class="badge bg-primary bg-opacity-10 text-primary mb-1">Perusahaan Jasa</span>
+                    <h6 class="fw-bold text-dark mb-1">CV Jasa Nusantara</h6>
+                    <p class="text-muted small mb-0">"Laporan arus kas metode langsungnya teliti banget, sangat membantu akuntan internal."</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Slide 2 -->
+          <div class="carousel-item">
+            <div class="row g-4 justify-content-center">
+              <div class="col-sm-6 col-lg-4 col-xl-3">
+                <div class="review-screenshot-card">
+                  <div class="review-img-wrapper mb-3" onclick="zoomChatImg('asset/f4.jpeg', 'Hitung HPP Kuliner - Warung Bu Rini')">
+                    <img src="asset/f4.jpeg" alt="Bukti Chat Review 4" class="review-screenshot-img">
+                    <div class="review-img-overlay"><i class="bi bi-zoom-in fs-3"></i></div>
+                  </div>
+                  <div class="mt-auto">
+                    <span class="badge bg-success bg-opacity-10 text-success mb-1">UMKM Kuliner</span>
+                    <h6 class="fw-bold text-dark mb-1">Warung Bu Rini</h6>
+                    <p class="text-muted small mb-0">"HPP usaha kuliner saya sekarang jelas, margin tiap bulan jadi ketahuan dengan pasti."</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-sm-6 col-lg-4 col-xl-3">
+                <div class="review-screenshot-card">
+                  <div class="review-img-wrapper mb-3" onclick="zoomChatImg('asset/f5.jpeg', 'Koreksi Rasio - Tugas Akhir S1')">
+                    <img src="asset/f5.jpeg" alt="Bukti Chat Review 5" class="review-screenshot-img">
+                    <div class="review-img-overlay"><i class="bi bi-zoom-in fs-3"></i></div>
+                  </div>
+                  <div class="mt-auto">
+                    <span class="badge bg-info bg-opacity-10 text-info mb-1">Studi Akademik</span>
+                    <h6 class="fw-bold text-dark mb-1">Tugas Akhir Akuntansi</h6>
+                    <p class="text-muted small mb-0">"Ternyata ada salah rujuk sel di rasio likuiditas. Makasih udah dibantu benahi mas!"</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-sm-6 col-lg-4 col-xl-3">
+                <div class="review-screenshot-card">
+                  <div class="review-img-wrapper mb-3" onclick="zoomChatImg('https://placehold.co/600x900/0f766e/ffffff?text=Bukti+Chat+6', 'Simpan Pinjam RAT - Kospin Sejahtera')">
+                    <img src="asset/f6.jpg" alt="Bukti Chat Review 6" class="review-screenshot-img">
+                    <div class="review-img-overlay"><i class="bi bi-zoom-in fs-3"></i></div>
+                  </div>
+                  <div class="mt-auto">
+                    <span class="badge bg-warning bg-opacity-10 text-warning mb-1">Koperasi</span>
+                    <h6 class="fw-bold text-dark mb-1">Kospin Sejahtera</h6>
+                    <p class="text-muted small mb-0">"Pengerjaan cepat sebelum batas waktu RAT. Laporan simpan pinjam anggota transparan."</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Tombol Navigasi Kiri & Kanan -->
+        <button class="carousel-control-prev" type="button" data-bs-target="#testimoniCarousel" data-bs-slide="prev" style="width: 5%; filter: invert(1);">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#testimoniCarousel" data-bs-slide="next" style="width: 5%; filter: invert(1);">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        </button>
+      </div>
+
+    </div>
+  </section>
+</div>
+
+<!-- MODAL ZOOM CHAT -->
+<div class="modal fade" id="zoomChatModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered modal-lg">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h6 class="modal-title fw-bold" id="zoomChatTitle">Bukti Tangkapan Layar Chat</h6>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Tutup"></button>
+      </div>
+      <div class="modal-body text-center p-3">
+        <img id="zoomChatImgSrc" src="" alt="Zoom Screenshot" class="img-fluid rounded-3 border" style="max-height: 75vh; width: auto;">
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer><div class="container">
+<div class="row g-4 mb-4">
+<div class="col-lg-4"><h5 class="fw-bold mb-3">TruVal<span style="color:var(--truval-tosca)">.</span></h5><p class="small">Layanan profesional pemeriksaan, perapihan, dan verifikasi korelasi angka laporan keuangan terstruktur.</p></div>
+<div class="col-lg-3 col-6"><h6 class="fw-bold mb-3">Navigasi</h6><ul class="list-unstyled small mb-0">
+<li class="mb-2"><a href="index.html">Beranda</a></li>
+<li class="mb-2"><a href="tentang.html">Layanan Kami</a></li>
+<li class="mb-2"><a href="portofolio.html">Portofolio</a></li>
+<li class="mb-2"><a href="testimoni.html">Testimoni</a></li></ul></div>
+<div class="col-lg-5 col-6"><h6 class="fw-bold mb-3">Hubungi Kami</h6><p class="small mb-3">Konsultasi online gratis siap membantu pemeriksaan dokumen keuangan Anda.</p>
+<div class="d-flex">
+<a href="https://www.tiktok.com/@truval.id?_r=1&_t=ZS-9AjYHNof9B1" target="_blank" class="social-icon" aria-label="TikTok"><i class="bi bi-tiktok"></i></a>
+<a href="https://www.instagram.com/truval.id?cplk=MWtoMzBtdW14bDF4Zg==" target="_blank" class="social-icon" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+<a href="https://wa.me/6285600030264?text=Halo%20TruVal,%20saya%20ingin%20konsultasi%20mengenai%20laporan%20keuangan.%0A%0ANama:%20%0AJenis%20Usaha/Akademik:%20%0AKendala%20Laporan:%20" target="_blank" class="social-icon" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+<a href="mailto:info@truvalfinance.com" class="social-icon" aria-label="Email"><i class="bi bi-envelope-fill"></i></a></div></div>
+</div>
+<div class="border-top border-secondary border-opacity-25 pt-3 text-center small"><p class="mb-0">&copy; 2026 TruVal Finance Services. All rights reserved.</p></div>
+</div></footer>
+
+<!-- FLOATING WA BUTTON -->
+<a href="https://wa.me/6285600030264?text=Halo%20TruVal,%20saya%20ingin%20konsultasi%20mengenai%20laporan%20keuangan.%0A%0ANama:%20%0AJenis%20Usaha/Akademik:%20%0AKendala%20Laporan:%20" id="floatWaBtn" class="float-wa" target="_blank" aria-label="Hubungi WhatsApp"><i class="bi bi-whatsapp"></i></a>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
