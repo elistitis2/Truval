@@ -1,4 +1,4 @@
-root {
+:root {
   --truval-navy: #0A192F;
   --truval-navy-light: #1E293B;
   --truval-tosca: #14B8A6;
@@ -91,13 +91,13 @@ h1, h2, h3, h4, h5, h6, .navbar-brand, .price, .modal-title {
 }
 
 .btn-accent {
-  background-color: var(--truval-navy);
+  background-color: var(--truval-navy) !important;
   color: #ffffff !important;
   font-weight: 600;
   font-size: 0.95rem;
   border-radius: 10px;
   padding: 12px 26px;
-  border: none;
+  border: 1px solid var(--truval-navy);
   transition: all .25s cubic-bezier(0.16, 1, 0.3, 1);
   font-family: 'Plus Jakarta Sans', sans-serif;
   position: relative;
@@ -107,16 +107,17 @@ h1, h2, h3, h4, h5, h6, .navbar-brand, .price, .modal-title {
 }
 
 .btn-accent:hover {
-  background-color: var(--truval-tosca-dark);
+  background-color: var(--truval-tosca-dark) !important;
+  border-color: var(--truval-tosca-dark) !important;
   color: #ffffff !important;
   transform: translateY(-2px);
   box-shadow: 0 8px 20px rgba(13, 148, 136, 0.3);
 }
 
 .btn-outline-custom {
-  border: 1px solid var(--truval-border);
-  background: #ffffff;
-  color: var(--truval-navy);
+  border: 1px solid var(--truval-navy) !important;
+  background: #ffffff !important;
+  color: var(--truval-navy) !important;
   font-weight: 600;
   font-size: 0.95rem;
   border-radius: 10px;
@@ -127,9 +128,9 @@ h1, h2, h3, h4, h5, h6, .navbar-brand, .price, .modal-title {
 }
 
 .btn-outline-custom:hover {
-  background: var(--truval-tosca-light);
-  border-color: var(--truval-tosca);
-  color: var(--truval-navy);
+  background: var(--truval-tosca-light) !important;
+  border-color: var(--truval-tosca-dark) !important;
+  color: var(--truval-navy) !important;
   transform: translateY(-2px);
 }
 
@@ -167,7 +168,6 @@ h1, h2, h3, h4, h5, h6, .navbar-brand, .price, .modal-title {
   flex-grow: 1;
 }
 
-/* FULL SCREEN ARTICLE READER VIEW */
 .article-reader-view {
   display: none;
   background-color: #ffffff;
@@ -279,6 +279,13 @@ h1, h2, h3, h4, h5, h6, .navbar-brand, .price, .modal-title {
   font-weight: 700;
   cursor: pointer;
   user-select: none;
+  transition: background-color 0.25s ease, color 0.25s ease, transform 0.25s ease;
+}
+
+.notion-pill-highlight:hover {
+  background-color: var(--truval-tosca-dark);
+  color: #ffffff;
+  transform: translateY(-2px);
 }
 
 /* ===== MARQUEE BANNER ===== */
