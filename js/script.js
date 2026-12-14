@@ -1,3 +1,41 @@
+// DATA ARTIKEL DI BERANDA
+const articlesData = [
+  {
+    title: "Kenapa Neraca Laporan Keuangan Sering 'Unbalanced'?",
+    category: "Tips Audit",
+    content: "Ketidakseimbangan neraca (selisih antara Aset vs Kewajiban + Ekuitas) umumnya dipicu oleh:\n\n1. Pencatatan transaksi yang tidak konsisten pada posisi debet dan kredit.\n2. Penyesuaian nilai persediaan atau akun buku besar yang belum diperbarui.\n3. Keterkaitan formula antara laporan laba rugi, perubahan ekuitas, dan posisi keuangan akhir.\n\nPenelusuran bertahap pada jurnal dan buku besar membantu mengidentifikasi sumber selisih agar neraca kembali seimbang."
+  },
+  {
+    title: "Menyusun CaLK & Tabel Laporan yang Rapi",
+    category: "Studi Akademik",
+    content: "Laporan yang rapi memudahkan pembaca maupun penelaah memverifikasi setiap pos angka tanpa kebingungan.\n\nHal penting yang perlu dijaga:\n- Format satuan angka, tanda pemisah desimal, dan perataan kolom yang konsisten.\n- Penjelasan kebijakan dan rincian pos pada Catatan atas Laporan Keuangan (CaLK).\n- Kesesuaian angka ringkasan dengan lampiran atau tabel pendukung."
+  },
+  {
+    title: "Rekonsiliasi HPP, Persediaan & Arus Kas Usaha",
+    category: "UMKM & Kas",
+    content: "Perhitungan HPP dan arus kas yang tepat membantu usaha melihat kondisi keuangan secara lebih objektif.\n\nDengan melakukan rekonsiliasi secara berkala, selisih antara catatan kas, stok barang, serta beban operasional dapat lebih cepat terdeteksi dan dirapikan."
+  }
+];
+
+function openArticleReader(index) {
+  const art = articlesData[index];
+  if (!art) return;
+  document.getElementById('readerCategory').innerText = art.category;
+  document.getElementById('readerTitle').innerText = art.title;
+  document.getElementById('readerContent').innerText = art.content;
+  document.getElementById('articleListGrid').style.display = 'none';
+  document.getElementById('articleReaderView').classList.add('active');
+  const section = document.getElementById('artikel-section');
+  if (section) section.scrollIntoView({ behavior: 'smooth', block: 'start' });
+}
+
+function closeArticleReader() {
+  const view = document.getElementById('articleReaderView');
+  const grid = document.getElementById('articleListGrid');
+  if (view) view.classList.remove('active');
+  if (grid) grid.style.display = 'flex';
+}
+
 // Filter Portofolio
 document.querySelectorAll('.chip').forEach(function(c){
   c.addEventListener('click', function(){
@@ -7,6 +45,7 @@ document.querySelectorAll('.chip').forEach(function(c){
     document.querySelectorAll('.book-item').forEach(function(b){
       b.style.display = (cat === 'all' || b.dataset.cat === cat) ? '' : 'none';
     });
+    checkScroll();
   });
 });
 
@@ -19,7 +58,6 @@ function openPortfolioModal(id, client, subtitle, desc, filePath) {
   const downloadBtn = document.getElementById('btnDownloadPorto');
   const targetFile = filePath || ('porto/' + id.replace('#', '') + '.xlsx');
   downloadBtn.setAttribute('href', targetFile);
-
   var myModal = new bootstrap.Modal(document.getElementById('portfolioModal'));
   myModal.show();
 }
@@ -90,11 +128,13 @@ function checkScroll() {
   elements.forEach(el => {
     const rect = el.getBoundingClientRect();
     const windowHeight = window.innerHeight || document.documentElement.clientHeight;
-    if (rect.top <= windowHeight * 0.85) {
+    if (rect.top <= windowHeight * 0.95) {
       el.classList.add('visible');
     }
   });
 }
+
 window.addEventListener('scroll', checkScroll);
 window.addEventListener('load', checkScroll);
+document.addEventListener('DOMContentLoaded', checkScroll);
 setTimeout(checkScroll, 200);
